@@ -8,6 +8,11 @@
 <body>
     <h1>Mi tienda</h1>
     <p>Bienvenidos a mi e-shop</p>
+    <h2>Nuestros Productos</h2>
     
+    {% for p in productos %}
+    <p>{{p.emoji}} {{p.nombre}}</p>
+
+    {% endfor %}
 </body>
 </html>
